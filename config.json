@@ -1,0 +1,101 @@
+{
+  "hubPort": 5000,
+  "profile": "auto",
+  "botsPerProxy": 2,
+  "count": 6,
+  "botName": null,
+  "fpTz": "Europe/Berlin|-60",
+  "proxies": [],
+  "gameUrl": null,
+  "pageOrigin": null,
+  "testUrl": "wss://213-245-254-51-ip.gota.io:1503",
+  "mouseHz": 25,
+  "splitStaggerMs": [
+    45,
+    70
+  ],
+  "respawnDelayMs": [
+    1000,
+    3000
+  ],
+  "joinMode": "instant",
+  "transport": "utls",
+  "connectStaggerMs": [
+    1000,
+    2500
+  ],
+  "perIpJoinGapMs": 3000,
+  "spawnStaggerMs": [
+    800,
+    1600
+  ],
+  "despawnStaggerMs": [
+    300,
+    800
+  ],
+  "handshake": {
+    "sendClientHello": true,
+    "nameAtConnect": true,
+    "pingIntervalMs": 25000,
+    "challengeTimeoutMs": 5000,
+    "e2DelayMs": [
+      20,
+      80
+    ],
+    "d7DelayMs": [
+      5,
+      15
+    ],
+    "e5Style": "rtt",
+    "send7e": true,
+    "sevenEDelayMs": [
+      80,
+      150
+    ],
+    "sendD9": false,
+    "d9DelayMs": [
+      8,
+      20
+    ],
+    "preAuthMouse": true,
+    "send68": true,
+    "mouseAtConnect": false,
+    "e2FrameStyle": "capture",
+    "sendLegacyHello": false,
+    "legacyVersionString": "Gota.io 3.2.13",
+    "wsDeflate": true
+  },
+  "stdKeys": {
+    "ivA": null,
+    "ivB": null
+  },
+  "verbose": false,
+  "testMode": false,
+  "cellAutoRespawn": true,
+  "cellRespawnDelayMs": [
+    400,
+    1200
+  ],
+  "maxDeathsPerSocket": 12,
+  "cloneHoldWhileBrowserInGame": false,
+  "botsPerDonor": 1,
+  "proxiesFile": "proxies.txt",
+  "refusalWaveThreshold": 3,
+  "refusalWaveWindowMs": 10000,
+  "refusalWavePauseMs": 30000,
+  "maxPerGateway": 4,
+  "gatewayStormThreshold": 3,
+  "gatewayStormWindowMs": 20000,
+  "gatewayCoolMs": 90000,
+  "autoWarm": true,
+  "botNames": [],
+  "botNamesMode": "split",
+  "nslKey": "nsl_GFTwRwmNLOpJbGg3oWvrmyPT7HYye19a",
+  "nslKeys": [
+    "nsl_GFTwRwmNLOpJbGg3oWvrmyPT7HYye19a"
+  ],
+  "warmSolveConcurrency": 4,
+  "warmAtOnce": 6,
+  "warmLean": true,
+  "dialWarmOnly": true
+}

@@ -1,0 +1,193 @@
+size: 224422 magic: 0061736d
+section 1 (type): 286B at 11
+section 2 (import): 353B at 300
+section 3 (function): 414B at 656
+section 4 (table): 5B at 1072
+section 5 (memory): 3B at 1079
+section 6 (global): 25B at 1084
+section 7 (export): 272B at 1112
+section 9 (element): 211B at 1387
+section 12 (dataCount): 1B at 1600
+section 10 (code): 207732B at 1605
+section 11 (data): 15082B at 209340
+
+=== IMPORTS (58) ===
+  a.a : func type 0
+  a.b : func type 5
+  a.c : func type 2
+  a.d : func type 5
+  a.e : func type 2
+  a.f : func type 3
+  a.g : func type 2
+  a.h : func type 3
+  a.i : func type 2
+  a.j : func type 3
+  a.k : func type 4
+  a.l : func type 5
+  a.m : func type 7
+  a.n : func type 12
+  a.o : func type 2
+  a.p : func type 8
+  a.q : func type 2
+  a.r : func type 3
+  a.s : func type 3
+  a.t : func type 8
+  a.u : func type 3
+  a.v : func type 7
+  a.w : func type 12
+  a.x : func type 3
+  a.y : func type 0
+  a.z : func type 2
+  a.A : func type 2
+  a.B : func type 2
+  a.C : func type 2
+  a.D : func type 3
+  a.E : func type 4
+  a.F : func type 3
+  a.G : func type 4
+  a.H : func type 3
+  a.I : func type 2
+  a.J : func type 2
+  a.K : func type 5
+  a.L : func type 2
+  a.M : func type 8
+  a.N : func type 8
+  a.O : func type 8
+  a.P : func type 8
+  a.Q : func type 1
+  a.R : func type 1
+  a.S : func type 3
+  a.T : func type 3
+  a.U : func type 2
+  a.V : func type 3
+  a.W : func type 1
+  a.X : func type 3
+  a.Y : func type 3
+  a.Z : func type 3
+  a._ : func type 0
+  a.$ : func type 2
+  a.aa : func type 2
+  a.ba : func type 15
+  a.ca : func type 2
+  a.da : func type 2
+
+=== EXPORTS (49) ===
+  ea : memory #0
+  fa : func #194
+  ga : func #113
+  ha : func #140
+  ia : func #98
+  ja : func #122
+  ka : func #218
+  la : func #219
+  ma : func #108
+  na : func #220
+  oa : func #97
+  pa : func #126
+  qa : func #115
+  ra : func #221
+  sa : func #91
+  ta : func #81
+  ua : func #85
+  va : func #132
+  wa : func #58
+  xa : func #127
+  ya : func #114
+  za : func #155
+  Aa : func #74
+  Ba : func #133
+  Ca : func #156
+  Da : func #101
+  Ea : func #112
+  Fa : func #173
+  Ga : func #116
+  Ha : func #128
+  Ia : func #174
+  Ja : func #131
+  Ka : func #222
+  La : func #129
+  Ma : func #119
+  Na : func #62
+  Oa : func #111
+  Pa : func #138
+  Qa : func #160
+  Ra : global #1
+  Sa : global #2
+  Ta : func #287
+  Ua : func #370
+  Va : func #374
+  Wa : func #343
+  Xa : func #346
+  Ya : func #392
+  Za : func #345
+  _a : func #427
+
+=== ASCII strings in data section (79) ===
+  slice index starts at 
+   but ends at 
+  byte range starts at 
+   index out of bounds: the len is 
+   but the index is 
+  start byte index 
+  ' is out of bounds for string of length 
+  end byte index 
+  range start index 
+  " out of range for slice of length 
+  range end index 
+  assertion `left 
+   right` failed
+    left: 
+   right: 
+   right` failed: 
+  Hcannot access a Thread Local Storage value during or after destruction: 
+  <redacted>
+  & is not a char boundary; it is inside 
+   (bytes 
+   of string)
+  &copy_from_slice: source slice length (
+  +) does not match destination slice length (
+  attempt to join into collection with len > usize::MAX
+  ,closure invoked recursively or after being droppedfinish: callbacks should be Somefinish: result sh
+  nullFnOnce called more than once_KIGzvmNlHH7$3SwBpphwWdIZMfKmid > len{
+  00123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+  tQTJxyvbPAju5QiHu3CXdEgQCalaPJg1sVvGIeJboZLnxEfDOU9IPxapWsvlRhkqPxdObgLf3t8trPiNQHqnQphfzfLsF1a2GqT
+  YK/7B=
+  1R123456789abcdef
+  XxYuo1EKOTDgKYntcBNZVdLmeJGWMHjcrqpqr
+  falsetrue
+  ":\"\\\b\f\n\r\t
+  attempted to take ownership of Rust value while it was borrowed
+  reentrant initclosure invoked recursively or after being droppedLazy instance has previously been po
+  null pointer passed to rustrecursive use of an object detected which would lead to unsafe aliasing i
+  assertion failed: psize >= size + min_overheadassertion failed: psize <= size + max_overheadrwlock h
+  AccessError
+  capacity overflow
+  a formatting trait implementation returned an error when the underlying stream did notError
+  0123456789abcdef
+  assertion failed: parts.len() >= 4assertion failed: buf.len() >= MAX_SIG_DIGITSNaNinf00.assertion fa
+  attempt to divide by zero`async fn` resumed after completionassertion failed: buf[0] > b'0'.assertio
+  `-*$ 7t+`<
+  #a[D%!
+  `!|, /
+  )1$N*-Q
+  TUUUUUU
+  UUUUUU
+  {UUUUUU
+  lUUUUUU
+  UU(EUU}_UUUUUUUUU
+  *UUUUUU
+  TUUUUU+
+  UUUUUUU
+  %..........
+  ...............*.....
+   )....
+  /.............'
+  E......................
+  ...............
+  ..............................;............3A..............CB.
+  ....4.............7..!............80............5.
+  1.,#.........6
+  2..........6(
+  ............<
+  assertion failed: d.mant > 0assertion failed: d.mant < (1 << 61)assertion failed: d.minus > 0asserti
+  ..0x0123456789ABCDEFRefCell already mutably borrowedRefCell already borrowed

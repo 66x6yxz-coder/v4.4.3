@@ -1,0 +1,3124 @@
+{
+  "version": 1,
+  "savedAt": 1798509877353,
+  "exits": {
+    "rst.geekproxy.net:1080@gtp319ad3c3-package-standard-country-de-session-z0t1a0001-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798117116028,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798117181637,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "91.1.124.43",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798116795214,
+      "dials": 2,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798116795214,
+          "v": "ip",
+          "info": "exit 91.1.124.43 (Deutsche Telekom AG)"
+        },
+        {
+          "t": 1798116805406,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798117125157,
+          "v": "silent",
+          "info": "stalled (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798117181637,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798345587998,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798116322009
+    },
+    "rst.geekproxy.net:1080@gtp319ad3c3-package-standard-country-de-pool-2-mode-fast-session-z0t2b0002-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798116600300,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798116614553,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "92.208.144.234",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798116600295,
+      "dials": 1,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798116600295,
+          "v": "ip",
+          "info": "exit 92.208.144.234 (ARCOR-IP)"
+        },
+        {
+          "t": 1798116601701,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798116606309,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798116614553,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798345587998,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798116322009
+    },
+    "rst.geekproxy.net:1080@gtp319ad3c3-package-standard-country-de-pool-2-mode-fast-session-de01k7qz2m-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798143555506,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798143564887,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "79.212.98.213",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798137987479,
+      "dials": 1,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798137987479,
+          "v": "ip",
+          "info": "exit 79.212.98.213 (Deutsche Telekom AG)"
+        },
+        {
+          "t": 1798143564887,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798116322009
+    },
+    "rst.geekproxy.net:1080@gtp319ad3c3-package-standard-session-xk6dxmvtbk-time-10": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 0,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 0,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "5.29.50.75",
+      "exitOrg": "BroadBand",
+      "exitIpAt": 1798137990661,
+      "dials": 0,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798137990661,
+          "v": "ip",
+          "info": "exit 5.29.50.75 (BroadBand)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798116322009
+    },
+    "rst.geekproxy.net:8989@gtp319ad3c3-package-standard-session-xk6dxmvtbk-time-10": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 0,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 0,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "5.29.50.75",
+      "exitOrg": "BroadBand",
+      "exitIpAt": 1798137992999,
+      "dials": 0,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798137992999,
+          "v": "ip",
+          "info": "exit 5.29.50.75 (BroadBand)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798116322009
+    },
+    "rst.geekproxy.net:1080@gtp319ad3c3-package-standard-country-de-session-xk6dxmvtbk-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798138189768,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798138222722,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "91.21.165.160",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798137995837,
+      "dials": 2,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798137995837,
+          "v": "ip",
+          "info": "exit 91.21.165.160 (Deutsche Telekom AG)"
+        },
+        {
+          "t": 1798138066333,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798138069094,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798138073457,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798138222722,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798116322009
+    },
+    "rst.geekproxy.net:8989@gtp319ad3c3-package-standard-country-de-session-xk6dxmvtbk-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 0,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 0,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "91.21.165.160",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798137998094,
+      "dials": 0,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798137998094,
+          "v": "ip",
+          "info": "exit 91.21.165.160 (Deutsche Telekom AG)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798116322009
+    },
+    "rst.geekproxy.net:1080@gtp319ad3c3-package-standard-country-fr-session-xk6dxmvtbk-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 0,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 0,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "5.49.18.37",
+      "exitOrg": "BOUYGUES Telecom ISP Wireline",
+      "exitIpAt": 1798138000805,
+      "dials": 0,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798138000805,
+          "v": "ip",
+          "info": "exit 5.49.18.37 (BOUYGUES Telecom ISP Wireline)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798116322009
+    },
+    "rst.geekproxy.net:1080@gtp319ad3c3-package-standard-country-de-session-hrdig0vtrj-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 0,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 0,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "92.208.25.230",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798138003654,
+      "dials": 0,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798138003654,
+          "v": "ip",
+          "info": "exit 92.208.25.230 (ARCOR-IP)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798116322009
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-wboot1-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798258164496,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798258172729,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "2.212.77.146",
+      "exitOrg": "Mediaways",
+      "exitIpAt": 1798258164491,
+      "dials": 1,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798258164491,
+          "v": "ip",
+          "info": "exit 2.212.77.146 (Mediaways)"
+        },
+        {
+          "t": 1798258172729,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798258162041
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-wboot2-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798258415627,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798258546824,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "95.112.44.127",
+      "exitOrg": "Telefonica Germany GmbH & Co.",
+      "exitIpAt": 1798258415622,
+      "dials": 1,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798258415622,
+          "v": "ip",
+          "info": "exit 95.112.44.127 (Telefonica Germany GmbH & Co.)"
+        },
+        {
+          "t": 1798258428421,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798258488988,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798258546824,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798258413911
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-wboot3-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798258802530,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798258908032,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "93.208.81.9",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798258802525,
+      "dials": 1,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798258802525,
+          "v": "ip",
+          "info": "exit 93.208.81.9 (Deutsche Telekom AG)"
+        },
+        {
+          "t": 1798258842145,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798258908032,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798258800076
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-wboot4-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 1798259489377,
+      "lastDialAt": 1798266709413,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798266776068,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "92.209.189.46",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798259038074,
+      "dials": 4,
+      "passes": 2,
+      "history": [
+        {
+          "t": 1798259038074,
+          "v": "ip",
+          "info": "exit 92.209.189.46 (ARCOR-IP)"
+        },
+        {
+          "t": 1798259211309,
+          "v": "pass",
+          "info": "lived 167s"
+        },
+        {
+          "t": 1798259275277,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798259489377,
+          "v": "pass",
+          "info": "lived 63s"
+        },
+        {
+          "t": 1798259550079,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798264036412,
+          "v": "decay",
+          "info": "degraded→cold (idle another 20min)"
+        },
+        {
+          "t": 1798266719470,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798266776068,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798259032673
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-bot1-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798266794950,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798266863538,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "92.209.54.146",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798266794946,
+      "dials": 1,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798266794946,
+          "v": "ip",
+          "info": "exit 92.209.54.146 (ARCOR-IP)"
+        },
+        {
+          "t": 1798266805591,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798266863538,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798266793148
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-bot2-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798266879967,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798266946785,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "93.225.236.66",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798266879963,
+      "dials": 1,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798266879963,
+          "v": "ip",
+          "info": "exit 93.225.236.66 (Deutsche Telekom AG)"
+        },
+        {
+          "t": 1798266889569,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798266946785,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798266877911
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23w2-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798267914823,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798268010937,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "89.246.151.1",
+      "exitOrg": "Airspace Communications GmbH",
+      "exitIpAt": 1798267474213,
+      "dials": 2,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798267474213,
+          "v": "ip",
+          "info": "exit 89.246.151.1 (Airspace Communications GmbH)"
+        },
+        {
+          "t": 1798267508153,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798267570783,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798267948762,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798268010937,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798267472043
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23x1-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798346619386,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798346619386,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "2.211.92.180",
+      "exitOrg": "Mediaways",
+      "exitIpAt": 1798344998369,
+      "dials": 7,
+      "passes": 3,
+      "history": [
+        {
+          "t": 1798268434822,
+          "v": "ip",
+          "info": "exit 88.74.166.88 (Arcor AG & Co)"
+        },
+        {
+          "t": 1798268479908,
+          "v": "pass",
+          "info": "lived 44s"
+        },
+        {
+          "t": 1798268538896,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798269855596,
+          "v": "decay",
+          "info": "degraded→cold (idle another 20min)"
+        },
+        {
+          "t": 1798272708987,
+          "v": "pass",
+          "info": "lived 182s"
+        },
+        {
+          "t": 1798273333046,
+          "v": "pass",
+          "info": "lived 15s"
+        },
+        {
+          "t": 1798273395964,
+          "v": "silent",
+          "info": "stalled (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798273458316,
+          "v": "silent",
+          "info": "stalled (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798273517374,
+          "v": "silent",
+          "info": "stalled (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798344998369,
+          "v": "ip",
+          "info": "exit 2.211.92.180 (Mediaways) — DRIFTED (was 2.211.92.180)"
+        },
+        {
+          "t": 1798345068697,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345092292,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798345165739,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345169091,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798268433733
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23w5-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798268686849,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798268794187,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "80.143.62.84",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798268686845,
+      "dials": 1,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798268686845,
+          "v": "ip",
+          "info": "exit 80.143.62.84 (Deutsche Telekom AG)"
+        },
+        {
+          "t": 1798268689238,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798268693591,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798268701796,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798268794187,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798268685101
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23w9-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 1798346387690,
+      "lastDialAt": 1798346390424,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798346439120,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "79.234.209.156",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798345029412,
+      "dials": 18,
+      "passes": 17,
+      "history": [
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798345612252,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798345828970,
+          "v": "pass",
+          "info": "lived 34s"
+        },
+        {
+          "t": 1798345912269,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346000346,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346016295,
+          "v": "pass",
+          "info": "lived 106s"
+        },
+        {
+          "t": 1798346094033,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346099453,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346187639,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346192072,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346196745,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798346320319,
+          "v": "pass",
+          "info": "lived 46s"
+        },
+        {
+          "t": 1798346362655,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346387690,
+          "v": "pass",
+          "info": "lived 113s"
+        },
+        {
+          "t": 1798346403229,
+          "v": "silent",
+          "info": "ws-closed 1006 (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798346439120,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798432471547,
+          "v": "decay",
+          "info": "degraded→cold (idle another 20min)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798269049724
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23y2-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798345041543,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798345169215,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "176.4.216.8",
+      "exitOrg": "Telefonica Germany GmbH & Co.",
+      "exitIpAt": 1798345001923,
+      "dials": 3,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798269366679,
+          "v": "ip",
+          "info": "exit 2.211.83.15 (Mediaways)"
+        },
+        {
+          "t": 1798269369904,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798269408884,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798269471175,
+          "v": "proxyfail",
+          "info": "connect-failed"
+        },
+        {
+          "t": 1798345001923,
+          "v": "ip",
+          "info": "exit 176.4.216.8 (Telefonica Germany GmbH & Co.) — DRIFTED (was 176.4.216.8)"
+        },
+        {
+          "t": 1798345069280,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345092431,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798345166189,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345169215,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798269364774
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23y7-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798345119918,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798345176327,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "91.21.193.85",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798345023334,
+      "dials": 5,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798269562179,
+          "v": "ip",
+          "info": "exit 95.222.155.37 (Vodafone NRW GmbH)"
+        },
+        {
+          "t": 1798345023334,
+          "v": "ip",
+          "info": "exit 91.21.193.85 (Deutsche Telekom AG) — DRIFTED (was 91.21.193.85)"
+        },
+        {
+          "t": 1798345100240,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798345100641,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798345126862,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345129667,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345132557,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798345136760,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798345173261,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 5/3)"
+        },
+        {
+          "t": 1798345176327,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 6/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798269560396
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23w3-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 1798346361910,
+      "lastDialAt": 1798346453764,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798346617404,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "89.1.59.207",
+      "exitOrg": "NetCologne Gesellschaft fuer Telekommunikation mbH",
+      "exitIpAt": 1798345006119,
+      "dials": 9,
+      "passes": 3,
+      "history": [
+        {
+          "t": 1798273779192,
+          "v": "ip",
+          "info": "exit 89.246.164.89 (1&1 Versatel Deutschland GmbH)"
+        },
+        {
+          "t": 1798345006119,
+          "v": "ip",
+          "info": "exit 89.1.59.207 (NetCologne Gesellschaft fuer Tel) — DRIFTED (was 89.1.59.207)"
+        },
+        {
+          "t": 1798345066789,
+          "v": "preauth",
+          "info": "connect-failed-tls (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345098612,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798345169543,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345172285,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798345209666,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798346196745,
+          "v": "pass",
+          "info": "auto-warm: boot-warm OK (185.6.123.26)"
+        },
+        {
+          "t": 1798346324616,
+          "v": "pass",
+          "info": "lived 51s"
+        },
+        {
+          "t": 1798346360439,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346361910,
+          "v": "pass",
+          "info": "lived 89s"
+        },
+        {
+          "t": 1798346406382,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346443899,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346549208,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798346565911,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798346617404,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798273778045
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23y4-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798345048740,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798345209036,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "88.65.207.233",
+      "exitOrg": "Arcor AG",
+      "exitIpAt": 1798345009656,
+      "dials": 2,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798273782954,
+          "v": "ip",
+          "info": "exit 141.84.69.20 (LRZ Munich)"
+        },
+        {
+          "t": 1798345009656,
+          "v": "ip",
+          "info": "exit 88.65.207.233 (Arcor AG) — DRIFTED (was 88.65.207.233)"
+        },
+        {
+          "t": 1798345070157,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345092574,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798345169126,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345174814,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798345209036,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798273778045
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23y5-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 0,
+      "lastDialAt": 1798345064799,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798345172788,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "46.114.91.220",
+      "exitOrg": "Telefonica Germany GmbH & Co.",
+      "exitIpAt": 1798345676211,
+      "dials": 3,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798273785940,
+          "v": "ip",
+          "info": "exit 149.224.206.142 (Wilhelm.Tel GmbH)"
+        },
+        {
+          "t": 1798345078129,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345099774,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798345104746,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798345166836,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345166894,
+          "v": "preauth",
+          "info": "connect-failed-tls (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798345172788,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798345676211,
+          "v": "ip",
+          "info": "exit 46.114.91.220 (Telefonica Germany GmbH & Co.) — DRIFTED (was 46.114.91.220)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798273778045
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23w6-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 1798346196745,
+      "lastDialAt": 1798346215047,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798346282954,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "92.217.97.11",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798345016295,
+      "dials": 20,
+      "passes": 3,
+      "history": [
+        {
+          "t": 1798345037092,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 9/3)"
+        },
+        {
+          "t": 1798345037990,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 10/3)"
+        },
+        {
+          "t": 1798345040827,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 11/3)"
+        },
+        {
+          "t": 1798345044354,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 12/3)"
+        },
+        {
+          "t": 1798345047026,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 13/3)"
+        },
+        {
+          "t": 1798345050492,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 14/3)"
+        },
+        {
+          "t": 1798345060042,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 15/3)"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798345612252,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798345648994,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345652377,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345654846,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798346196745,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798346225672,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798346248956,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346279960,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798346282954,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798273778045
+    },
+    "rst.geekproxy.net:1080@gtp1b133687-package-standard-country-de-mode-fast-session-n23w8-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 1798346196745,
+      "lastDialAt": 1798346215047,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798346283665,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "92.208.105.214",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798345026063,
+      "dials": 7,
+      "passes": 10,
+      "history": [
+        {
+          "t": 1798345305372,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798345326959,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 5/3)"
+        },
+        {
+          "t": 1798345329850,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 6/3)"
+        },
+        {
+          "t": 1798345331686,
+          "v": "pass",
+          "info": "lived 22s"
+        },
+        {
+          "t": 1798345341141,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345344125,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798345347105,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798345349991,
+          "v": "pass",
+          "info": "lived 15s"
+        },
+        {
+          "t": 1798345587999,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798345612252,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798345653870,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798345656323,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798346196745,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798346227633,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798346250532,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798346281118,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798346283665,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798273778045
+    },
+    "rst.geekproxy.net:1080@gtp082bcb1d-package-standard-country-de-mode-fast-session-u29x1-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 1798435629754,
+      "lastDialAt": 1798435416264,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798435629754,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "79.255.139.211",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798432471543,
+      "dials": 12,
+      "passes": 5,
+      "history": [
+        {
+          "t": 1798433609251,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798433652015,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798433655026,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433658043,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433942099,
+          "v": "pass",
+          "info": "auto-warm: boot-warm OK (exit ?)"
+        },
+        {
+          "t": 1798434261084,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798434264950,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798434485388,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798434490947,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798434491083,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 5/3)"
+        },
+        {
+          "t": 1798434494197,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 6/3)"
+        },
+        {
+          "t": 1798434532256,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 7/3)"
+        },
+        {
+          "t": 1798434792365,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 8/3)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435394943,
+          "v": "pass",
+          "info": "lived 300s"
+        },
+        {
+          "t": 1798435470328,
+          "v": "pass",
+          "info": "lived 300s"
+        },
+        {
+          "t": 1798435579731,
+          "v": "pass",
+          "info": "lived 300s"
+        },
+        {
+          "t": 1798435629754,
+          "v": "pass",
+          "info": "lived 300s"
+        },
+        {
+          "t": 1798504344586,
+          "v": "decay",
+          "info": "warm→cold (no pass in 40min)"
+        }
+      ],
+      "created": 1798432470247
+    },
+    "rst.geekproxy.net:1080@gtp082bcb1d-package-standard-country-de-mode-fast-session-u29x2-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 1798433942099,
+      "lastDialAt": 1798435379041,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798435379041,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "91.7.144.100",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798432488997,
+      "dials": 12,
+      "passes": 1,
+      "history": [
+        {
+          "t": 1798432488997,
+          "v": "ip",
+          "info": "exit 91.7.144.100 (Deutsche Telekom AG)"
+        },
+        {
+          "t": 1798432509785,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798432747020,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798432789112,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433546498,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798433569748,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798433608968,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798433651000,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433942099,
+          "v": "pass",
+          "info": "auto-warm: boot-warm OK (91.7.144.100)"
+        },
+        {
+          "t": 1798434262219,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798434264261,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798434419678,
+          "v": "silent",
+          "info": "ws-closed 1006 (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        }
+      ],
+      "created": 1798432470247
+    },
+    "rst.geekproxy.net:1080@gtp082bcb1d-package-standard-country-de-mode-fast-session-u29x3-time-120": {
+      "state": "cold",
+      "strikes": 0,
+      "lastPassAt": 1798435451203,
+      "lastDialAt": 1798435122005,
+      "lastStrikeAt": 1798435370484,
+      "lastSeenAt": 1798435451203,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "87.156.39.213",
+      "exitOrg": "Deutsche Telekom AG",
+      "exitIpAt": 1798432493896,
+      "dials": 9,
+      "passes": 3,
+      "history": [
+        {
+          "t": 1798432499912,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798432512396,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798432747290,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433546324,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798433608063,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798433650380,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798433672460,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433705576,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433942099,
+          "v": "pass",
+          "info": "auto-warm: boot-warm OK (145.224.73.161)"
+        },
+        {
+          "t": 1798433982197,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798434108583,
+          "v": "silent",
+          "info": "ws-closed 1006 (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798434272490,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798434299729,
+          "v": "silent",
+          "info": "ws-closed 1006 (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435114054,
+          "v": "pass",
+          "info": "lived 17s"
+        },
+        {
+          "t": 1798435370484,
+          "v": "silent",
+          "info": "ws-closed 1006 (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798435451203,
+          "v": "pass",
+          "info": "lived 17s"
+        },
+        {
+          "t": 1798504344586,
+          "v": "decay",
+          "info": "warm→cold (no pass in 40min)"
+        }
+      ],
+      "created": 1798432470247
+    },
+    "rst.geekproxy.net:1080@gtp082bcb1d-package-standard-country-de-mode-fast-session-u29x4-time-120": {
+      "state": "cold",
+      "strikes": 2,
+      "lastPassAt": 0,
+      "lastDialAt": 1798435085981,
+      "lastStrikeAt": 1798435120554,
+      "lastSeenAt": 1798435120554,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "187.40.57.130",
+      "exitOrg": "PacketHub S.A",
+      "exitIpAt": 1798432497269,
+      "dials": 13,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798432497269,
+          "v": "ip",
+          "info": "exit 187.40.57.130 (PacketHub S.A)"
+        },
+        {
+          "t": 1798432504096,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798432750363,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798432791840,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798432794560,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798432798514,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 5/3)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433548281,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798433612372,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798433619093,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798433622169,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433652744,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798434313004,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798434390358,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798434468058,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798434474308,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435106680,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798435120554,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        }
+      ],
+      "created": 1798432470247
+    },
+    "rst.geekproxy.net:1080@gtp082bcb1d-package-standard-country-de-mode-fast-session-u29x5-time-120": {
+      "state": "cold",
+      "strikes": 2,
+      "lastPassAt": 0,
+      "lastDialAt": 1798435085981,
+      "lastStrikeAt": 1798435208381,
+      "lastSeenAt": 1798435208381,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "87.122.17.61",
+      "exitOrg": "1&1 Versatel Deutschland GmbH",
+      "exitIpAt": 1798432499906,
+      "dials": 11,
+      "passes": 0,
+      "history": [
+        {
+          "t": 1798432499906,
+          "v": "ip",
+          "info": "exit 87.122.17.61 (1&1 Versatel Deutschland GmbH)"
+        },
+        {
+          "t": 1798432511098,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798432746503,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798432767545,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433543571,
+          "v": "silent",
+          "info": "ws-closed 1006 (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798433553201,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798433672428,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798434341523,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798434418303,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798434431596,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798434455056,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798434473736,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798434476021,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435103553,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798435141293,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798435208381,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        }
+      ],
+      "created": 1798432470247
+    },
+    "rst.geekproxy.net:1080@gtp082bcb1d-package-standard-country-de-mode-fast-session-u29x6-time-120": {
+      "state": "burned",
+      "strikes": 3,
+      "lastPassAt": 1798433942099,
+      "lastDialAt": 1798435381014,
+      "lastStrikeAt": 1798435387942,
+      "lastSeenAt": 1798435387942,
+      "degradedAt": 0,
+      "burnReason": "preauth: challenge-timeout (3 strikes)",
+      "burnedAt": 1798435387942,
+      "exitIp": "92.208.239.200",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798432504090,
+      "dials": 13,
+      "passes": 1,
+      "history": [
+        {
+          "t": 1798432758425,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798432787808,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 5/3)"
+        },
+        {
+          "t": 1798433508958,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433543629,
+          "v": "identity",
+          "info": "ws-closed 1008 'You were kicked. Invalid session. Please disable any scripts or extensions and r'"
+        },
+        {
+          "t": 1798433590266,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798433605037,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798433705460,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798433708518,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 4/3)"
+        },
+        {
+          "t": 1798433711478,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 5/3)"
+        },
+        {
+          "t": 1798433714425,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 6/3)"
+        },
+        {
+          "t": 1798433717715,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 7/3)"
+        },
+        {
+          "t": 1798433879654,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798433942099,
+          "v": "pass",
+          "info": "auto-warm: boot-warm OK (9.246.45.48)"
+        },
+        {
+          "t": 1798433950090,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798434468791,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798434474293,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 3/3)"
+        },
+        {
+          "t": 1798435080337,
+          "v": "reset",
+          "info": "manual reset (all)"
+        },
+        {
+          "t": 1798435106421,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798435117942,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798435387942,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 3/3)"
+        }
+      ],
+      "created": 1798432470247
+    },
+    "rst.geekproxy.net:8989@gtp082bcb1d-package-standard-country-de-pool-2-mode-fast-session-q0pjctge5s-time-1440": {
+      "state": "warm",
+      "strikes": 0,
+      "lastPassAt": 1798509867614,
+      "lastDialAt": 1798509720685,
+      "lastStrikeAt": 1798504368921,
+      "lastSeenAt": 1798509867614,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "77.22.207.70",
+      "exitOrg": "Vodafone Kabel Deutschland GmbH",
+      "exitIpAt": 1798504344582,
+      "dials": 11,
+      "passes": 28,
+      "history": [
+        {
+          "t": 1798507347892,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798507455846,
+          "v": "pass",
+          "info": "auto-warm: boot-warm OK (77.22.207.70)"
+        },
+        {
+          "t": 1798507503290,
+          "v": "clean",
+          "info": "no-world-after-confirm"
+        },
+        {
+          "t": 1798507605306,
+          "v": "clean",
+          "info": "no-world-after-confirm"
+        },
+        {
+          "t": 1798507767298,
+          "v": "clean",
+          "info": "no-world-after-confirm"
+        },
+        {
+          "t": 1798507842058,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507967235,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507980493,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798508296451,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798508309886,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798508412101,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798508580097,
+          "v": "pass",
+          "info": "lived 92s"
+        },
+        {
+          "t": 1798508745722,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798508794498,
+          "v": "clean",
+          "info": "no-world-after-confirm"
+        },
+        {
+          "t": 1798508896285,
+          "v": "clean",
+          "info": "no-world-after-confirm"
+        },
+        {
+          "t": 1798508903998,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798509497886,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509733111,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509773419,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798509867614,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        }
+      ],
+      "created": 1798504269282
+    },
+    "rst.geekproxy.net:8989@gtp082bcb1d-package-standard-country-de-pool-2-mode-fast-session-a0vthq6iuw-time-1440": {
+      "state": "cold",
+      "strikes": 1,
+      "lastPassAt": 1798506541341,
+      "lastDialAt": 1798506541352,
+      "lastStrikeAt": 1798506549524,
+      "lastSeenAt": 1798506549524,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "92.209.205.105",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798504346792,
+      "dials": 4,
+      "passes": 29,
+      "history": [
+        {
+          "t": 1798505570298,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505584697,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505599087,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505613487,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505627704,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505642111,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505656908,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505671297,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505686504,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505700491,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505715502,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798505722896,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798506025921,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798506252358,
+          "v": "pass",
+          "info": "lived 225s"
+        },
+        {
+          "t": 1798506274730,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798506290087,
+          "v": "clean",
+          "info": "no-world-after-confirm"
+        },
+        {
+          "t": 1798506346108,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798506541341,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798506549524,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798507842069,
+          "v": "decay",
+          "info": "degraded→cold (idle another 20min)"
+        }
+      ],
+      "created": 1798504269282
+    },
+    "rst.geekproxy.net:8989@gtp082bcb1d-package-standard-country-de-pool-2-mode-fast-session-7zsfwzpgmm-time-1440": {
+      "state": "warm",
+      "strikes": 0,
+      "lastPassAt": 1798509867614,
+      "lastDialAt": 1798509773429,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798509867614,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "2.211.29.81",
+      "exitOrg": "Mediaways",
+      "exitIpAt": 1798504349075,
+      "dials": 11,
+      "passes": 51,
+      "history": [
+        {
+          "t": 1798506873883,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798507191962,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798507206698,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798507278682,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798507350686,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798507455846,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507842058,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798507967235,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507980493,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798508080400,
+          "v": "pass",
+          "info": "lived 92s"
+        },
+        {
+          "t": 1798508094293,
+          "v": "pass",
+          "info": "lived 92s"
+        },
+        {
+          "t": 1798508196093,
+          "v": "pass",
+          "info": "lived 92s"
+        },
+        {
+          "t": 1798508745722,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798508903998,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798509219965,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509233500,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509335906,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509510684,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509773419,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798509867614,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        }
+      ],
+      "created": 1798504269282
+    },
+    "rst.geekproxy.net:8989@gtp082bcb1d-package-standard-country-de-pool-2-mode-fast-session-a9jmbxan9c-time-1440": {
+      "state": "degraded",
+      "strikes": 2,
+      "lastPassAt": 1798509773419,
+      "lastDialAt": 1798509773429,
+      "lastStrikeAt": 1798509799834,
+      "lastSeenAt": 1798509799834,
+      "degradedAt": 1798509789554,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "92.208.101.176",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798504352879,
+      "dials": 10,
+      "passes": 17,
+      "history": [
+        {
+          "t": 1798506541341,
+          "v": "pass",
+          "info": "auto-warm: boot-warm OK (92.208.101.176)"
+        },
+        {
+          "t": 1798506557696,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798506873883,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507455846,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507471947,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798507483635,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798507842058,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507859952,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798507871391,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798507967235,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507980493,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798508357888,
+          "v": "pass",
+          "info": "lived 92s"
+        },
+        {
+          "t": 1798508745722,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798508763924,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798508773540,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        },
+        {
+          "t": 1798508903998,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798508911930,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798509773419,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798509789554,
+          "v": "silent",
+          "info": "respawn-timeout (+1 strike → 1/3)"
+        },
+        {
+          "t": 1798509799834,
+          "v": "preauth",
+          "info": "challenge-timeout (+1 strike → 2/3)"
+        }
+      ],
+      "created": 1798504269282
+    },
+    "rst.geekproxy.net:8989@gtp082bcb1d-package-standard-country-de-pool-2-mode-fast-session-9p74y8gocv-time-1440": {
+      "state": "warm",
+      "strikes": 0,
+      "lastPassAt": 1798509867614,
+      "lastDialAt": 1798509803641,
+      "lastStrikeAt": 0,
+      "lastSeenAt": 1798509867614,
+      "degradedAt": 0,
+      "burnReason": null,
+      "burnedAt": 0,
+      "exitIp": "92.208.64.99",
+      "exitOrg": "ARCOR-IP",
+      "exitIpAt": 1798504355100,
+      "dials": 11,
+      "passes": 29,
+      "history": [
+        {
+          "t": 1798506474887,
+          "v": "clean",
+          "info": "no-world-after-confirm"
+        },
+        {
+          "t": 1798506541341,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798506873883,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798507455846,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507773855,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798507788502,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798507842058,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798507890298,
+          "v": "clean",
+          "info": "no-world-after-confirm"
+        },
+        {
+          "t": 1798507967235,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798507980493,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798508574285,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798508745722,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798508903998,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        },
+        {
+          "t": 1798509231453,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509246289,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509348482,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509720489,
+          "v": "pass",
+          "info": "lived 309s"
+        },
+        {
+          "t": 1798509773419,
+          "v": "pass",
+          "info": "auto-warm revive: clearance verified alive (page 200)"
+        },
+        {
+          "t": 1798509816084,
+          "v": "clean",
+          "info": "no-world-after-confirm"
+        },
+        {
+          "t": 1798509867614,
+          "v": "pass",
+          "info": "auto-warm skip: warm <45 min, clearance fresh"
+        }
+      ],
+      "created": 1798504269282
+    }
+  }
+}

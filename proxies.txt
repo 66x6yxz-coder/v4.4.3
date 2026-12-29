@@ -1,0 +1,6 @@
+# pool-2 test set (2026-12-29) — 5 CONFIRMED-RESIDENTIAL exits from the user's 100-line pool-2 list
+# class-audited via ip-api through the tunnel: 4x Vodafone, 1x Telefonica. time-1440 sticky.
+http://gtp082bcb1d-package-standard-country-de-pool-2-mode-fast-session-q0pjctge5s-time-1440:ea8fb5b6@rst.geekproxy.net:8989
+http://gtp082bcb1d-package-standard-country-de-pool-2-mode-fast-session-7zsfwzpgmm-time-1440:ea8fb5b6@rst.geekproxy.net:8989
+http://gtp082bcb1d-package-standard-country-de-pool-2-mode-fast-session-a9jmbxan9c-time-1440:ea8fb5b6@rst.geekproxy.net:8989
+http://gtp082bcb1d-package-standard-country-de-pool-2-mode-fast-session-9p74y8gocv-time-1440:ea8fb5b6@rst.geekproxy.net:8989

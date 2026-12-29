@@ -1,0 +1,18 @@
+node_modules/
+logs/
+*.log
+
+# local self-signed test certs (tools/tls-echo.js)
+tools/tls-echo-certs/
+
+# vendored libcurl-impersonate bundle (recycle-proof for the sandbox;
+# impers downloads its own platform copy on other machines)
+.impers-cache/
+
+# v4.2.0: transient auto-warm state (regenerated per run) + scratch dirs
+scripts/nsl-session.json
+tools/.auto-warm.json
+tools/.warm-exit.json
+tools/.warm-servers.json
+proxies.txt.bak-warm
+n23w*/

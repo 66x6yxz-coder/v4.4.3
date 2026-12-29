@@ -1,0 +1,34 @@
+# v3.4.1 pool — 11 proxies, 1 bot per IP (botsPerProxy: 1 in config.json).
+# Bare host:port:user:pass lines = protocol "auto" (socks5 → http fallback).
+# Each proxy gets ONE stable TLS identity (see lib/tls-profiles.js):
+# proxy → curl-impersonate target (Chrome ClientHello) + matching UA,
+# logged at boot as the "[pool] TLS identities" table.
+#
+# GATEWAY providers (2026-12-22: one host, one PORT per exit IP):
+#   paste the dashboard's  protocol://user:pass@host:PORT  line, ONE LINE PER PORT.
+#   NO-credential "host:port" lines only work if IP-whitelist auth is ON in the
+#   dashboard — otherwise the SOCKS5 greeting is rejected → curl:97.
+#   The gateway host's own ASN is meaningless — judge the EXITS:
+#     node tools/ip-quality.js --through
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 145.79.185.132:5432:84ydj:7ee74vgq
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 45.38.107.97:6014:rrnnebne:1w9uwohihndo
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 198.23.243.226:6361:rrnnebne:1w9uwohihndo
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 38.154.185.97:6370:rrnnebne:1w9uwohihndo
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 198.46.161.42:5092:rrnnebne:1w9uwohihndo
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 64.137.10.153:5803:rrnnebne:1w9uwohihndo
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 104.164.49.38:7693:rrnnebne:1w9uwohihndo
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 23.26.71.145:5628:rrnnebne:1w9uwohihndo
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 104.239.107.47:5699:rrnnebne:1w9uwohihndo
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 23.229.19.94:8689:rrnnebne:1w9uwohihndo
+# dead pool (2026-12-21: all hosting-class, ghosted after 7c) — 2.57.20.2:6983:rrnnebne:1w9uwohihndo
+
+socks5://gtp319ad3c3-package-standard-session-fxvyhqi1rq-time-120:773b9d81@rst.geekproxy.net:1080
+socks5://gtp319ad3c3-package-standard-session-813y68h6a0-time-120:773b9d81@rst.geekproxy.net:1080
+socks5://gtp319ad3c3-package-standard-session-jximwucxua-time-120:773b9d81@rst.geekproxy.net:1080
+socks5://gtp319ad3c3-package-standard-session-kpuvpjesaj-time-120:773b9d81@rst.geekproxy.net:1080
+socks5://gtp319ad3c3-package-standard-session-giawr8c53f-time-120:773b9d81@rst.geekproxy.net:1080
+socks5://gtp319ad3c3-package-standard-session-g2qzu0xxln-time-120:773b9d81@rst.geekproxy.net:1080
+socks5://gtp319ad3c3-package-standard-session-a4pnf9sibv-time-120:773b9d81@rst.geekproxy.net:1080
+socks5://gtp319ad3c3-package-standard-session-so94prltfe-time-120:773b9d81@rst.geekproxy.net:1080
+socks5://gtp319ad3c3-package-standard-session-7q6pc21ppu-time-120:773b9d81@rst.geekproxy.net:1080
+socks5://gtp319ad3c3-package-standard-session-qli6lzcnee-time-120:773b9d81@rst.geekproxy.net:1080

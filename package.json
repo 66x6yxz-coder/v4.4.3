@@ -1,0 +1,27 @@
+{
+  "name": "gota-bots",
+  "version": "4.4.3",
+  "description": "Gota.io mouse-following bots \u2014 v4.3.1: parallel NSL solving (per-key CPM allows it, 429 = free retry; 50-exit pool \u2248 5 min instead of 30+), lean warm (skip the JS/CSS asset replay \u2014 Dec-26 evidence says the clearance + exit class, not the asset traffic, is what the join rides on), multi-key rotation for signup-credit accounts (nslKeys[] + nsl-solve.mjs --balance)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node lib/crypto.js selftest",
+    "demo": "node server.js demo",
+    "tls-check": "node tools/tls-check.js",
+    "proxy-test": "node tools/proxy-test.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "https-proxy-agent": "^7.0.0",
+    "impers": "^0.1.6",
+    "socks-proxy-agent": "^8.0.5",
+    "ws": "^8.23.3"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "allowScripts": {
+    "koffi@3.5.1": true
+  }
+}
